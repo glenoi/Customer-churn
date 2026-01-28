@@ -1,0 +1,112 @@
+{
+  "intervention_strategies": [
+    {
+      "segment": "Dormant User",
+      "intervention_name": "$5 Cashback Campaign",
+      "description": "Automated $5 cashback offer for dormant users to reactivate engagement",
+      "customer_count": 9,
+      "current_churn_rate": 100.0,
+      "expected_new_churn_rate": 75.0,
+      "customers_retained": 2.0,
+      "cost_per_customer": 5,
+      "total_investment": 45,
+      "gross_savings": 1575.0,
+      "net_savings": 1530.0,
+      "roi_percent": 3400.0
+    },
+    {
+      "segment": "Declined Transactions",
+      "intervention_name": "Overdraft Protection Offer",
+      "description": "Offer overdraft protection and balance alerts to reduce declined transactions",
+      "customer_count": 56,
+      "current_churn_rate": 7.1,
+      "expected_new_churn_rate": 4.6,
+      "customers_retained": 1.0,
+      "cost_per_customer": 0,
+      "total_investment": 0,
+      "gross_savings": 980.0,
+      "net_savings": 980.0,
+      "roi_percent": "N/A (cost-free)"
+    },
+    {
+      "segment": "Feature Non-Adopter",
+      "intervention_name": "In-App Tutorial Campaign",
+      "description": "Create personalized in-app tutorials for mobile deposit and other features",
+      "customer_count": 25,
+      "current_churn_rate": 8.0,
+      "expected_new_churn_rate": 6.4,
+      "customers_retained": 0.0,
+      "cost_per_customer": 2,
+      "total_investment": 50,
+      "gross_savings": 280.0,
+      "net_savings": 230.0,
+      "roi_percent": 460.0
+    },
+    {
+      "segment": "High-Value At-Risk",
+      "intervention_name": "Investment Product Launch",
+      "description": "Offer investment and wealth management options for high-value customers",
+      "customer_count": 4,
+      "current_churn_rate": 100.0,
+      "expected_new_churn_rate": 60.0,
+      "customers_retained": 2.0,
+      "cost_per_customer": 50,
+      "total_investment": 200,
+      "gross_savings": 1120.0,
+      "net_savings": 920.0,
+      "roi_percent": 460.0
+    }
+  ],
+  "total_impact": {
+    "sample_investment": 295,
+    "sample_net_savings": 3660.0,
+    "sample_customers_retained": 5.0,
+    "projected_annual_investment": 4868.0,
+    "projected_annual_savings": 60390.0,
+    "projected_customers_retained": 82.0,
+    "implementation_timeline_months": 3,
+    "kpis_to_track": [
+      "30-day retention rate",
+      "Feature adoption rate",
+      "Campaign ROI",
+      "Customer satisfaction score"
+    ]
+  },
+  "segment_statistics": {
+    "Dormant User": {
+      "count": 9,
+      "avg_churn_probability": 0.9013805602343861,
+      "current_churn_rate": 1.0,
+      "avg_balance": 83177.22222222222,
+      "avg_estimated_salary": 102127.55222222224
+    },
+    "General": {
+      "count": 117,
+      "avg_churn_probability": 0.03974229108691531,
+      "current_churn_rate": 0.017094017094017096,
+      "avg_balance": 63000.454529914525,
+      "avg_estimated_salary": 107809.91735042735
+    },
+    "Declined Transactions": {
+      "count": 56,
+      "avg_churn_probability": 0.06627750841404481,
+      "current_churn_rate": 0.07142857142857142,
+      "avg_balance": 19354.2625,
+      "avg_estimated_salary": 114240.6455357143
+    },
+    "Feature Non-Adopter": {
+      "count": 25,
+      "avg_churn_probability": 0.09764094798776327,
+      "current_churn_rate": 0.08,
+      "avg_balance": 73373.4812,
+      "avg_estimated_salary": 110105.0968
+    },
+    "High-Value At-Risk": {
+      "count": 4,
+      "avg_churn_probability": 0.7509555810794462,
+      "current_churn_rate": 1.0,
+      "avg_balance": 115289.16249999999,
+      "avg_estimated_salary": 75529.7
+    }
+  }
+}
